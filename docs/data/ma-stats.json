@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-05T18:47:12Z",
+ "generated_at": "2026-12-06T00:04:37Z",
  "sample": 40,
  "windows": {
   "daily": "5 years",
@@ -9,7 +9,7 @@
  "rows": [
   {
    "instruments": 40,
-   "crosses_per_year": 18.1,
+   "crosses_per_year": 18.0,
    "reverse_pct": 65,
    "chop_pct": 13,
    "lag_bars": 24.5,
@@ -22,7 +22,7 @@
   },
   {
    "instruments": 40,
-   "crosses_per_year": 12.0,
+   "crosses_per_year": 12.8,
    "reverse_pct": 81,
    "chop_pct": 18,
    "lag_bars": 74.5,
@@ -35,8 +35,8 @@
   },
   {
    "instruments": 40,
-   "crosses_per_year": 9.3,
-   "reverse_pct": 82,
+   "crosses_per_year": 9.8,
+   "reverse_pct": 83,
    "chop_pct": 17,
    "lag_bars": 99.5,
    "line": "Daily 200",
@@ -49,8 +49,8 @@
   {
    "instruments": 40,
    "crosses_per_year": 9.2,
-   "reverse_pct": 49,
-   "chop_pct": 14,
+   "reverse_pct": 50,
+   "chop_pct": 15,
    "lag_bars": 4.5,
    "line": "Weekly 10",
    "timeframe": "weekly",
@@ -62,7 +62,7 @@
   {
    "instruments": 40,
    "crosses_per_year": 5.6,
-   "reverse_pct": 55,
+   "reverse_pct": 56,
    "chop_pct": 11,
    "lag_bars": 14.5,
    "line": "Weekly 30",
@@ -74,9 +74,9 @@
   },
   {
    "instruments": 40,
-   "crosses_per_year": 4.8,
+   "crosses_per_year": 4.9,
    "reverse_pct": 66,
-   "chop_pct": 15,
+   "chop_pct": 14,
    "lag_bars": 19.5,
    "line": "Weekly 40",
    "timeframe": "weekly",
