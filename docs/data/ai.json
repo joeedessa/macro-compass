@@ -1,62 +1,23 @@
 {
- "generated_at": "2026-12-19T02:34:04+00:00",
+ "generated_at": "2026-12-19T08:19:38+00:00",
  "credit": {
-  "bb": {
-   "label": "BB",
-   "series": "BAMLH0A1HYBB",
-   "last": 2.22,
+  "ig": {
+   "label": "Investment grade",
+   "series": "BAMLC0A0CM",
+   "last": 0.99,
    "date": "2026-12-17",
-   "chg_1m": 0.18,
-   "chg_3m": 0.66,
-   "chg_1y": 0.37,
+   "chg_1m": 0.07,
+   "chg_3m": 0.21,
+   "chg_1y": 0.18,
    "span_years": 3.0,
-   "n": 786,
+   "n": 785,
    "from": "2023-12-19",
-   "pct_span": 94.6,
-   "min_span": 1.5,
-   "max_span": 3.06
-  },
-  "ccc": {
-   "label": "CCC and below",
-   "series": "BAMLH0A3HYC",
-   "last": 13.54,
-   "date": "2026-12-17",
-   "chg_1m": 0.25,
-   "chg_3m": 2.78,
-   "chg_1y": 4.62,
-   "span_years": 3.0,
-   "n": 786,
-   "from": "2023-12-19",
-   "pct_span": 97.6,
-   "min_span": 6.9,
-   "max_span": 14.17
-  },
-  "hy": {
-   "label": "High yield",
-   "series": "BAMLH0A0HYM2",
-   "last": 3.71,
-   "date": "2026-12-17",
-   "chg_1m": 0.28,
-   "chg_3m": 1.01,
-   "chg_1y": 0.72,
-   "span_years": 3.0,
-   "n": 786,
-   "from": "2023-12-19",
-   "pct_span": 96.1,
-   "min_span": 2.59,
-   "max_span": 4.61
+   "pct_span": 88.8,
+   "min_span": 0.73,
+   "max_span": 1.21
   }
  },
  "long_credit": {},
- "dispersion": {
-  "last": 11.32,
-  "date": "2026-12-17",
-  "span_years": 3.0,
-  "pct_span": 96.9,
-  "min_span": 5.29,
-  "max_span": 11.9,
-  "chg_3m": 2.12
- },
  "protection": {},
  "ig_curve": [],
  "ust10": {
@@ -64,10 +25,10 @@
   "date": "2026-12-17",
   "chg_1y": 0.83
  },
- "ust2": {
-  "last": 4.81,
-  "date": "2026-12-17",
-  "chg_1y": 1.32
+ "gdp": {
+  "last": 33056.203,
+  "date": "2026-07-01",
+  "chg_1y": 1875.71
  },
  "margin": {
   "last": 1360714.0,
@@ -711,7 +672,7 @@
   "USD": 1.0,
   "JPY": 0.0061921,
   "TWD": 0.03023797,
-  "KRW": 0.00074404
+  "KRW": 0.00074239
  },
  "names": [
   {
@@ -2454,7 +2415,7 @@
    "name": "Micron",
    "layer": "memory",
    "currency": "USD",
-   "cap": 1032907009662.7184,
+   "cap": 911726391819.4818,
    "rev": 183158000000,
    "ebitda": 156421000000,
    "fcf": 90979000000,
@@ -2471,11 +2432,11 @@
    "capex_cover": 160.94,
    "pe": 7.28,
    "ps": 5.38,
-   "ev_ebitda": 6.61,
+   "ev_ebitda": 5.79,
    "gm": 84.64,
    "ytd": 173.23,
    "y1": 214.34,
-   "cap_usd": 1032907009663,
+   "cap_usd": 911726391819,
    "rev_usd": 183158000000,
    "ebitda_usd": 156421000000,
    "fcf_usd": 90979000000,
@@ -2543,12 +2504,12 @@
    "gm": 63.58,
    "ytd": 48.17,
    "y1": 67.39,
-   "cap_usd": 855890225701,
-   "rev_usd": 442302565438,
-   "ebitda_usd": 241510447017,
-   "fcf_usd": 152257698546,
-   "debt_usd": 12790905641,
-   "net_debt_usd": -147045169715
+   "cap_usd": 853996719485,
+   "rev_usd": 441324048998,
+   "ebitda_usd": 240976147736,
+   "fcf_usd": 151920855234,
+   "debt_usd": 12762608018,
+   "net_debt_usd": -146719858203
   },
   {
    "tv": "KRX:000660",
@@ -2577,12 +2538,12 @@
    "gm": 81.37,
    "ytd": 88.17,
    "y1": 127.7,
-   "cap_usd": 642200877399,
-   "rev_usd": 200396697222,
-   "ebitda_usd": 160945660035,
-   "fcf_usd": 91982882695,
-   "debt_usd": 13487716701,
-   "net_debt_usd": -71678390203
+   "cap_usd": 640780121189,
+   "rev_usd": 199953354863,
+   "ebitda_usd": 160589596140,
+   "fcf_usd": 91779386785,
+   "debt_usd": 13457877506,
+   "net_debt_usd": -71519814402
   },
   {
    "tv": "TWSE:2330",
@@ -3281,13 +3242,13 @@
  },
  "concentration": {
   "universe_n": 500,
-  "universe_cap": 73150525518967.58,
+  "universe_cap": 73029235684446.5,
   "top10_cap": 27352232333518.69,
   "mag7_cap": 21633244962908.21,
-  "ai_cap": 28064619823672.707,
-  "top10_pct": 37.4,
+  "ai_cap": 27943439205829.47,
+  "top10_pct": 37.5,
   "mag7_pct": 29.6,
-  "ai_pct": 38.4,
+  "ai_pct": 38.3,
   "largest": [
    {
     "s": "AAPL",
@@ -3331,9 +3292,10 @@
    }
   ]
  },
+ "nvda_gdp": 10.3,
  "korea": {
   "universe_n": 500,
-  "universe_cap": 4328515054597998.0,
+  "universe_cap": 4327895349489833.0,
   "memory_cap": 2013464404388428,
   "memory_pct": 46.5
  }
