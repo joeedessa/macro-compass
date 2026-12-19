@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-19T14:31:35+00:00",
+ "generated_at": "2026-12-19T18:47:51+00:00",
  "credit": {
+  "bbb": {
+   "label": "BBB",
+   "series": "BAMLC0A4CBBB",
+   "last": 1.25,
+   "date": "2026-12-17",
+   "chg_1m": 0.1,
+   "chg_3m": 0.3,
+   "chg_1y": 0.22,
+   "span_years": 3.0,
+   "n": 786,
+   "from": "2023-12-19",
+   "pct_span": 91.8,
+   "min_span": 0.92,
+   "max_span": 1.49
+  },
   "hy": {
    "label": "High yield",
    "series": "BAMLH0A0HYM2",
@@ -17,7 +32,24 @@
    "max_span": 4.61
   }
  },
- "long_credit": {},
+ "long_credit": {
+  "baa10y": {
+   "label": "Moody's Baa less 10-year Treasury",
+   "series": "BAA10Y",
+   "last": 1.59,
+   "date": "2026-12-17",
+   "from": "1986-01-02",
+   "span_years": 41.0,
+   "n": 10240,
+   "pct_10y": 13.3,
+   "pct_20y": 7.6,
+   "pct_span": 12.1,
+   "min_span": 1.16,
+   "max_span": 6.16,
+   "chg_3m": 0.15,
+   "chg_1y": -0.19
+  }
+ },
  "protection": {},
  "ig_curve": [],
  "ust10": {
@@ -30,10 +62,10 @@
   "date": "2026-12-17",
   "chg_1y": 1.32
  },
- "nfci": {
-  "last": -0.433,
-  "date": "2026-12-11",
-  "chg_1y": 0.08
+ "gdp": {
+  "last": 33056.203,
+  "date": "2026-07-01",
+  "chg_1y": 1875.71
  },
  "hh_gas": {
   "last": 3.29,
@@ -681,8 +713,8 @@
  "fx": {
   "USD": 1.0,
   "JPY": 0.0061921,
-  "TWD": 0.03023797,
-  "KRW": 0.00074239
+  "KRW": 0.00074239,
+  "TWD": 0.03023797
  },
  "names": [
   {
@@ -3302,6 +3334,7 @@
    }
   ]
  },
+ "nvda_gdp": 10.3,
  "korea": {
   "universe_n": 500,
   "universe_cap": 4327670725784019.0,
