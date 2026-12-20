@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-20T06:53:48+00:00",
+ "generated_at": "2026-12-20T12:51:43+00:00",
  "credit": {
+  "ccc": {
+   "label": "CCC and below",
+   "series": "BAMLH0A3HYC",
+   "last": 13.54,
+   "date": "2026-12-17",
+   "chg_1m": 0.25,
+   "chg_3m": 2.78,
+   "chg_1y": 4.62,
+   "span_years": 3.0,
+   "n": 786,
+   "from": "2023-12-19",
+   "pct_span": 97.6,
+   "min_span": 6.9,
+   "max_span": 14.17
+  },
   "hy": {
    "label": "High yield",
    "series": "BAMLH0A0HYM2",
@@ -18,32 +33,17 @@
   }
  },
  "long_credit": {},
- "protection": {
-  "vix": {
-   "label": "S&P 500 implied volatility",
-   "short": "VIX",
-   "series": "VIXCLS",
-   "last": 20.38,
-   "date": "2026-12-17",
-   "from": "1990-01-02",
-   "span_years": 37.0,
-   "n": 9341,
-   "pct_span": 64.7,
-   "min_span": 9.14,
-   "max_span": 82.69,
-   "chg_3m": 4.94
-  }
- },
+ "protection": {},
  "ig_curve": [],
+ "ust2": {
+  "last": 4.81,
+  "date": "2026-12-17",
+  "chg_1y": 1.32
+ },
  "nfci": {
   "last": -0.433,
   "date": "2026-12-11",
   "chg_1y": 0.08
- },
- "hh_gas": {
-  "last": 3.29,
-  "date": "2026-12-15",
-  "chg_1y": -0.61
  },
  "margin": {
   "last": 1360714.0,
@@ -685,9 +685,9 @@
  },
  "fx": {
   "USD": 1.0,
-  "TWD": 0.03023797,
+  "JPY": 0.0061921,
   "KRW": 0.00074239,
-  "JPY": 0.0061921
+  "TWD": 0.03023797
  },
  "names": [
   {
